@@ -81,4 +81,4 @@ Estas guías cubren las decisiones que vienen después:
 
 Rosiv es un sistema POS hecho para tenderos, restaurantes familiares y peluquerías en Colombia. Vende, cobra y controla tu inventario desde el celular, con o sin internet, y con factura electrónica DIAN incluida en el plan Starter.
 
-Puedes [probar Rosiv gratis](https://web.rosivhub.com) y ver si un POS es lo que le faltaba a tu negocio.
+Puedes [probar Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free) y ver si un POS es lo que le faltaba a tu negocio.

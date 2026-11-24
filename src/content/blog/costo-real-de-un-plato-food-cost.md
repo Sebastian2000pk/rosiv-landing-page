@@ -71,4 +71,4 @@ Y si quieres hacer la cuenta de precio y margen sin sacar la calculadora, puedes
 
 El costeo lo haces tú una vez por plato; lo que cambia con el tiempo es qué se vende. Rosiv registra cada venta plato por plato y guarda el historial, así sabes cuáles son en realidad tus cinco más vendidos antes de sentarte a costearlos.
 
-[Prueba Rosiv gratis](https://web.rosivhub.com) o mira [cómo funciona en un restaurante](/pos-para-restaurantes/).
+[Prueba Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free) o mira [cómo funciona en un restaurante](/pos-para-restaurantes/).

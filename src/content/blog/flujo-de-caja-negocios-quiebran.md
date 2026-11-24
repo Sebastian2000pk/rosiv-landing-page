@@ -68,4 +68,4 @@ Con un negocio chico, uno puede llevar el flujo de caja de memoria un tiempo. El
 
 Rosiv registra cada venta en el momento en que pasa y te da el reporte del día sin armarlo a mano al cerrar. El cierre de caja de cinco minutos se vuelve revisar un número, no sumar cuadernos.
 
-Si quieres probarlo en tu próximo cierre, [crea tu cuenta gratis](https://web.rosivhub.com).
+Si quieres probarlo en tu próximo cierre, [crea tu cuenta gratis](https://web.rosivhub.com/register-plan?plan=free).

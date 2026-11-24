@@ -67,7 +67,7 @@ A los tres les sirve un documento a su nombre. Si tu sistema solo saca tiquetes 
 
 Rosiv emite factura electrónica válida ante la DIAN desde la misma venta, a través de un proveedor tecnológico habilitado que ya viene integrado. La facturación está incluida desde el plan Starter.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com) y activar la facturación electrónica cuando la necesites.
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free) y activar la facturación electrónica cuando la necesites.
 
 ---
 

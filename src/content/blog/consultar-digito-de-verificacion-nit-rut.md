@@ -117,4 +117,4 @@ Tres prácticas que ahorran la mayoría de los rechazos:
 
 En Rosiv guardas los datos del cliente que factura seguido una sola vez, con su NIT y DV, y cada factura electrónica sale con el número correcto sin volver a digitarlo ni arriesgarte a un rechazo.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com).
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free).

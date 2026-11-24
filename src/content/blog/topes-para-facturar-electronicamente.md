@@ -85,7 +85,7 @@ Empezar antes de la obligación tiene una ventaja práctica: **aprendes el flujo
 
 Rosiv incluye factura electrónica DIAN desde el plan Starter, en el mismo sistema donde ya vendes y cobras, a través de un proveedor tecnológico habilitado. Si todavía no estás obligado, puedes usar el plan gratis y activar la facturación el día que te toque.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com).
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free).
 
 ---
 

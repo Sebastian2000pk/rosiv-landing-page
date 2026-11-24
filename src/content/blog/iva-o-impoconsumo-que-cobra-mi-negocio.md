@@ -67,7 +67,7 @@ Porque el impuesto no lo define el tamaño del local ni lo que hace "un negocio 
 
 Tener claro qué impuesto te toca es el primer paso. El siguiente es no volver a pensar en eso en cada venta: con Rosiv cobras desde el celular y, desde el plan Starter, la factura electrónica DIAN sale de la misma venta.
 
-Puedes [probar Rosiv gratis](https://web.rosivhub.com).
+Puedes [probar Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free).
 
 ---
 

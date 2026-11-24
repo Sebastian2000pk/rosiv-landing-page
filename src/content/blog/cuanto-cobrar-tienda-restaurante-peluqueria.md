@@ -51,4 +51,4 @@ Lo que cambia entre tienda, restaurante y peluquería no es la fórmula — es q
 
 El precio se desajusta cuando sube un costo y nadie lo revisa. Rosiv lleva tu inventario y el historial de ventas, así sabes qué productos o servicios se mueven más y por cuáles empezar cuando toque revisar precios.
 
-Puedes [abrir tu cuenta gratis](https://web.rosivhub.com) y empezar por tus productos más vendidos.
+Puedes [abrir tu cuenta gratis](https://web.rosivhub.com/register-plan?plan=free) y empezar por tus productos más vendidos.

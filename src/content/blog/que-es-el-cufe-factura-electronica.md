@@ -78,4 +78,4 @@ El [validador de CUFE de Rosiv](/validar-cufe-dian/) revisa el formato al instan
 
 Validar CUFEs sirve para revisar facturas que ya existen. Cuando eres tú quien factura, Rosiv genera el CUFE y envía la factura a validación de la DIAN desde la misma venta, sin que tengas que copiar ni revisar códigos.
 
-Puedes [probar Rosiv gratis](https://web.rosivhub.com).
+Puedes [probar Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free).

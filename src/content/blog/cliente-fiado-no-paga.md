@@ -52,4 +52,4 @@ No necesitas esperar a resolverlo todo de una vez. Puedes empezar a reemplazar e
 
 Para las cuentas de fiado por cliente, usa el control de fiados de arriba. Rosiv se encarga de la otra mitad: registra cada venta en el momento, con su historial, así la plata que sí cobraste queda clara y el fiado deja de mezclarse con la caja del día.
 
-Si quieres ordenar las ventas, [empieza gratis](https://web.rosivhub.com).
+Si quieres ordenar las ventas, [empieza gratis](https://web.rosivhub.com/register-plan?plan=free).

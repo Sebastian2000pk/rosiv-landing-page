@@ -90,7 +90,7 @@ Porque acá la conexión inestable no es la excepción, es martes cualquiera. Ti
 
 Rosiv funciona sin conexión: registras la venta y cobras aunque no haya internet, y todo se sincroniza cuando vuelve la conexión, sin digitar nada otra vez. Desde el plan Starter emite factura electrónica DIAN a través de un proveedor tecnológico habilitado.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com) y hacerle la prueba del modo avión.
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free) y hacerle la prueba del modo avión.
 
 ---
 

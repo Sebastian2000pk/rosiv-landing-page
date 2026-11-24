@@ -91,7 +91,7 @@ Si quieres ver la cuenta con números concretos, tenemos una [calculadora de imp
 
 Rosiv registra cada venta y emite la factura electrónica DIAN desde la misma venta, a través de un proveedor tecnológico habilitado, para que tengas al día cuánto vendes y tus reportes cuadren sin reconstruir nada a mano al final del mes. Una vez tengas claro con tu contador qué impuesto te corresponde, ese número es el que necesitas para declarar.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com).
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free).
 
 ---
 

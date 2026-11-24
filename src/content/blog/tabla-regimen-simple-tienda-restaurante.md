@@ -68,7 +68,7 @@ La ventaja del Régimen Simple sigue siendo la misma: una sola declaración anua
 
 Rosiv lleva el control de tus ventas del día a día, así que siempre sabes cuánto llevas facturado en el año sin tener que sumarlo a mano cuando se acerca la declaración. Eso hace mucho más fácil saber en qué rango de la tabla estás realmente, en vez de adivinarlo.
 
-Si quieres dejar de calcular esto a ojo, puedes [empezar gratis con Rosiv](https://web.rosivhub.com) y tener siempre a la mano el número real de tus ingresos del año.
+Si quieres dejar de calcular esto a ojo, puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free) y tener siempre a la mano el número real de tus ingresos del año.
 
 ---
 

@@ -45,4 +45,4 @@ Si quieres entender a fondo cómo se calcula ese dígito y por qué la DIAN lo e
 
 Una vez tienes claro tu NIT, el siguiente paso es facturar sin tener que escribirlo ni calcular nada cada vez que vendes. Rosiv es un sistema POS con facturación electrónica DIAN incluida: usa tu NIT y tu dígito de verificación automáticamente en cada factura.
 
-Puedes [probar Rosiv gratis](https://web.rosivhub.com) y dejar de preocuparte por estos detalles cada vez que vendes.
+Puedes [probar Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free) y dejar de preocuparte por estos detalles cada vez que vendes.

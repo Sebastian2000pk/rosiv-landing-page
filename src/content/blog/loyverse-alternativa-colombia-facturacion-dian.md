@@ -76,4 +76,4 @@ Si vas a cambiar, no cambies solo por "el que factura". Estas son las tres cosas
 
 Rosiv emite factura electrónica válida ante la DIAN a través de un proveedor tecnológico habilitado que ya viene integrado: registras la venta, se descuenta el inventario y la factura sale en el mismo paso. Funciona sin internet y sincroniza al volver la conexión. Empiezas en el plan gratuito; la factura electrónica viene desde el plan Starter.
 
-Si todavía estás comparando, lee [qué es un POS y cómo elegir uno](/blog/que-es-un-pos-y-para-que-sirve/). Si ya lo tienes claro, [prueba Rosiv gratis](https://web.rosivhub.com).
+Si todavía estás comparando, lee [qué es un POS y cómo elegir uno](/blog/que-es-un-pos-y-para-que-sirve/). Si ya lo tienes claro, [prueba Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free).

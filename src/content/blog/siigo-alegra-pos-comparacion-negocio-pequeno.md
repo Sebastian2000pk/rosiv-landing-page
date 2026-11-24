@@ -80,4 +80,4 @@ Si tu dolor es **"se me va el tiempo en la caja, no sé qué inventario tengo y 
 
 Rosiv es un POS de mostrador para negocios donde el dueño atiende su propia caja. Vendes desde el celular, el inventario se descuenta solo y la factura electrónica DIAN sale de la misma venta (desde el plan Starter), sin conceptos contables de por medio. Si no hay conexión sigues vendiendo, y todo se sincroniza cuando vuelve.
 
-[Pruébalo gratis](https://web.rosivhub.com) y mira si la lógica de mostrador te encaja mejor que la contable.
+[Pruébalo gratis](https://web.rosivhub.com/register-plan?plan=free) y mira si la lógica de mostrador te encaja mejor que la contable.

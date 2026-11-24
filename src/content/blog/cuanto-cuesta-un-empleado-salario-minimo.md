@@ -101,7 +101,7 @@ Lo que sí funciona:
 
 Rosiv te muestra cuánto estás vendiendo realmente y con qué margen, para que cuando suba el costo de nómina sepas exactamente qué precios tienes que mover y cuáles no — en vez de subir todo por igual y perder clientes de más.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com).
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free).
 
 ---
 

@@ -85,4 +85,4 @@ Rosiv es un sistema POS hecho en Colombia, para negocios colombianos. Emite fact
 
 Funciona sin conexión: registras la venta y se sincroniza cuando vuelve el internet. Está pensado para tiendas, restaurantes familiares y peluquerías, con inventario, historial de ventas y órdenes para mesas y domicilio.
 
-Puedes [probar Rosiv gratis](https://web.rosivhub.com), o si aún estás en la etapa de entender el concepto, empieza por [qué es un POS y cómo elegir uno](/blog/que-es-un-pos-y-para-que-sirve/).
+Puedes [probar Rosiv gratis](https://web.rosivhub.com/register-plan?plan=free), o si aún estás en la etapa de entender el concepto, empieza por [qué es un POS y cómo elegir uno](/blog/que-es-un-pos-y-para-que-sirve/).

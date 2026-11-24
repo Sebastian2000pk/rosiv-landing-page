@@ -96,7 +96,7 @@ Tres cosas prácticas, en orden de importancia:
 
 Rosiv registra cada venta a medida que ocurre, así que cuando llega la fecha del bimestre no tienes que reconstruir nada: el número de lo que facturaste ya está ahí, y sabes en qué rango del Régimen Simple estás realmente en vez de adivinarlo.
 
-Puedes [empezar gratis con Rosiv](https://web.rosivhub.com).
+Puedes [empezar gratis con Rosiv](https://web.rosivhub.com/register-plan?plan=free).
 
 ---
 
